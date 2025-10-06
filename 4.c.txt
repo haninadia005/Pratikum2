@@ -1,0 +1,8 @@
+Penjelasan
+- List<int?> → tanda ? berarti list boleh berisi nilai null.
+- Kalau kita pakai spread ...?list_1, artinya jika list tidak null → elemen dimasukkan, termasuk nilai null di dalamnya.
+- Output akhir:
+    [2, 1, null]
+    [0, 2, 1, null]
+    4
+- Jadi tidak error, tapi kalau pakai ...list_1 tanpa ? → bisa error kalau list ada null.

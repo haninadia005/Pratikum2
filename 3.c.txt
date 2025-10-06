@@ -1,0 +1,4 @@
+Penjelasan
+- Kalau langsung pakai var mhs1 = identitas; → bisa error karena tipenya beda.
+- Solusinya: gunakan Map<String, String>.from(...) untuk memastikan semua key–value berupa String.
+- Untuk kampus, karena ada key integer dan string, kita pakai Map<dynamic, String>.

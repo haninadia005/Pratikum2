@@ -1,0 +1,3 @@
+Penjelasan
+- FIFO (First In, First Out) → elemen yang masuk pertama akan keluar pertama.
+- Pada program ini, jika kita pakai removeFirst(), maka elemen pertama yang masuk (Eko setelah addFirst) atau Budi (data paling awal sebelum ada Eko) akan keluar lebih dulu sesuai urutan.
